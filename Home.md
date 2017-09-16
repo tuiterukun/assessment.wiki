@@ -6,4 +6,3 @@ Chrome でしか動作しません。
 
 ### 診断結果
 [こちら](Results)
-https://github.com/tuiterukun/assessment/wiki/Results
